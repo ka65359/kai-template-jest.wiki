@@ -11,11 +11,9 @@ Kongponents is a Vue component library of frequently needed UI elements. They we
 To begin developing Kongponents you will need to import each component individually.
 
 ```bash
-$ yarn add  @kongponents/kbutton
+yarn add  @kongponents/kbutton
 
-# or
-
-$ npm install @kongponents/kbutton
+npm install @kongponents/kbutton
 ```
 
 Import and register components globally
